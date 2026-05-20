@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Artem 👋
 
-<!--
-**artem-makovetskiy/artem-makovetskiy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Engineer with 5+ years building production systems —
+the last two years in **FinTech**: payment integrations, investment
+platforms, financial data pipelines.
 
-Here are some ideas to get you started:
+Currently expanding into **Go**, applying clean architecture and
+domain-driven design to build production-grade microservices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Core stack:** Go · PHP · PostgreSQL · Docker · REST
+
+**Domain focus:** FinTech · Payments · Investment platforms
+
+📍 Ukraine · Open to remote opportunities (EU/US)
+
+📫 time.evans.ratias@gmail.com · [LinkedIn coming soon]
