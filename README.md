@@ -12,5 +12,3 @@ domain-driven design to build production-grade microservices.
 **Domain focus:** FinTech · Payments · Investment platforms
 
 📍 Ukraine · Open to remote opportunities (EU/US)
-
-📫 time.evans.ratias@gmail.com · [LinkedIn coming soon]
